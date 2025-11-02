@@ -1,0 +1,200 @@
+img:res/itemIMG/Utensils.png
+name:Utensils
+price:100
+category:Home
+stock:25
+img:res/itemIMG/IPhone.png
+name: IPhone
+price:1,500
+category:Electronics
+stock:17
+
+
+
+
+img:res/itemIMG/Glass Table.png
+name:Glass Table
+price:4,999
+category:Home
+stock:4
+img:res/itemIMG/Sofa Set.png
+name:Sofa Set
+price:2,000
+category:Home
+stock:10
+img:res/itemIMG/Spatula Set.png
+name:Spatula Set
+price:400
+category:Home
+stock:15
+img:res/itemIMG/Table Set .png
+name:Table Set 
+price:1,499
+category:Home
+stock:9
+
+img:res/itemIMG/Wooden Table Black Set.png
+name:Wooden Table Black Set
+price:4,999
+category:Home
+stock:5
+img:res/itemIMG/Ergonotic Design Broom Set.png
+name:Ergonotic Design Broom Set
+price:4,999
+category:Home
+stock:25
+img:res/itemIMG/Asus Laptop.png
+name:Asus Laptop
+price:35,999
+category:Electronics
+stock:15
+img:res/itemIMG/Razor Laptop.png
+name:Razor Laptop
+price:150,999
+category:Electronics
+stock:5
+img:res/itemIMG/Samsung Laptop.png
+name:Samsung Laptop
+price:75,999
+category:Electronics
+stock:5
+img:res/itemIMG/Mechanical Keyboard(Ergonic Design).png
+name:Mechanical Keyboard(Ergonic Design)
+price:2,999
+category:Electronics
+stock:10
+img:res/itemIMG/Wireless Headphones.png
+name:Wireless Headphones
+price:1,999
+category:Electronics
+stock:10
+img:res/itemIMG/Xbox.png
+name:Xbox
+price:1,999
+category:Electronics
+stock:10
+img:res/itemIMG/Camo Satchel Bag.png
+name:Camo Satchel Bag
+price:499
+category:Fashion
+stock:15
+img:res/itemIMG/Black Fashion Bag.png
+name:Black Fashion Bag
+price:799
+category:Fashion
+stock:15
+img:res/itemIMG/Brown Fashion Bag.png
+name:Brown Fashion Bag
+price:500
+category:Fashion
+stock:10
+img:res/itemIMG/Crown Necklace Set.png
+name:Crown Necklace Set
+price:100
+category:Fashion
+stock:10
+img:res/itemIMG/Gold Earring.png
+name:Gold Earring
+price:99
+category:Fashion
+stock:10
+img:res/itemIMG/Pearl Earring.png
+name:Pearl Earring
+price:105
+category:Fashion
+stock:10
+img:res/itemIMG/Gold Square Necklace.png
+name:Gold Square Necklace
+price:100
+category:Fashion
+stock:10
+img:res/itemIMG/Eyeshadow Makeup Set.png
+name:Eyeshadow Makeup Set
+price:499
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Facial Scrub Organic.png
+name:Facial Scrub Organic
+price:370
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Hydrating Hand Cream.png
+name:Hydrating Hand Cream
+price:500
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Facial Moisturizer.png
+name:Facial Moisturizer
+price:320
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Body Lotion.png
+name:Body Lotion
+price:400
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Red Lipstick.png
+name:Red Lipstick
+price:120
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Rose Lipstick.png
+name:Rose Lipstick
+price:120
+category:Health & Beauty
+stock:10
+img:res/itemIMG/Kernel Corn.png
+name:Kernel Corn
+price:60
+category:Groceries
+stock:10
+img:res/itemIMG/Corned Beef.png
+name:Corned Beef
+price:40
+category:Groceries
+stock:10
+img:res/itemIMG/Extreme Chocolate Biscuit.png
+name:Extreme Chocolate Biscuit
+price:29
+category:Groceries
+stock:15
+img:res/itemIMG/Bravo Biscuit.png
+name:Bravo Biscuit
+price:20
+category:Groceries
+stock:15
+img:res/itemIMG/White Chocolate Biscuit.png
+name:White Chocolate Biscuit
+price:38
+category:Groceries
+stock:15
+img:res/itemIMG/Sweet & Spicy Pancit Canton.png
+name:Sweet & Spicy Pancit Canton
+price:29
+category:Groceries
+stock:15
+img:res/itemIMG/Calamansi Pancit Canton.png
+name:Calamansi Pancit Canton
+price:29
+category:Groceries
+stock:15
+img:res/itemIMG/iPhone 12.png
+name:iPhone 12
+price:999
+category:Electronics
+stock:0
+img:res/itemIMG/MacBook Pro.png
+name:MacBook Pro
+price:1,999
+category:Electronics
+stock:0
+img:res/itemIMG/Samsung Galaxy S20.png
+name:Samsung Galaxy S20
+price:799
+category:Electronics
+stock:1
+img:res/itemIMG/Nike Air Zoom Pegasus 38.png
+name:Nike Air Zoom Pegasus 38
+price:129
+category:Fashion
+stock:0

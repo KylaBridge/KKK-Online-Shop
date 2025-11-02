@@ -1,0 +1,4 @@
+admin:0
+Address:456 Elm Street, Alabama
+Mobile:987-654-3210
+Receiver:Jane Smith

@@ -1,0 +1,4 @@
+ItemName:Lola
+quantity:2
+ItemName:Charger
+quantity:1

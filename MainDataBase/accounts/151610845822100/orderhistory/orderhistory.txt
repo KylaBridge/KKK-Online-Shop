@@ -1,0 +1,30 @@
+UID:152401317799700
+ItemName:MacBook Pro
+quantity:3
+price:1,999
+OrderType:Credit/Debit Card
+dateOfOrder:2023-06-23
+expectedArrival:2023-06-24
+recieved:0
+address:500 Moss Street, California
+address:Peter Joe
+UID:152401333432200
+ItemName:Samsung Galaxy S20
+quantity:1
+price:799
+OrderType:Credit/Debit Card
+dateOfOrder:2023-06-23
+expectedArrival:2023-06-27
+recieved:0
+address:500 Moss Street, California
+address:Peter Joe
+UID:152401364697400
+ItemName:Nike Air Zoom Pegasus 38
+quantity:1
+price:129
+OrderType:Credit/Debit Card
+dateOfOrder:2023-06-23
+expectedArrival:2023-06-27
+recieved:0
+address:500 Moss Street, California
+address:Peter Joe

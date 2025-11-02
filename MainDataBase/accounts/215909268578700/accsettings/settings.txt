@@ -1,0 +1,22 @@
+admin:0
+
+
+Address:Manda
+Mobile:091111111
+Receiver:Kyla
+
+Address:sa bahay
+Mobile:09453156656
+Receiver:ME 
+
+Address:sa bahay
+Mobile:09453156656 (dont call)
+Receiver:jordan
+
+Address:9
+Mobile:utuy
+Receiver:w
+
+Address:Pluto
+Mobile:091234556789
+Receiver:w

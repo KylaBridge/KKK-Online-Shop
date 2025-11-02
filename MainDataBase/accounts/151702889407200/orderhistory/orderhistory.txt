@@ -1,0 +1,20 @@
+UID:152100901587800
+ItemName:iPhone 12
+quantity:1
+price:999
+OrderType:Credit/Debit Card
+dateOfOrder:2023-06-23
+expectedArrival:2023-06-23
+recieved:0
+address:456 Elm Street, Alabama
+address:Jane Smith
+UID:152100917798300
+ItemName:Nike Air Zoom Pegasus 38
+quantity:2
+price:129
+OrderType:Credit/Debit Card
+dateOfOrder:2023-06-23
+expectedArrival:2023-06-25
+recieved:0
+address:456 Elm Street, Alabama
+address:Jane Smith

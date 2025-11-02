@@ -1,0 +1,6 @@
+ItemName:Samsung Galaxy S20
+quantity:1
+ItemName:Nike Air Zoom Pegasus 38
+quantity:1
+ItemName:MacBook Pro
+quantity:3
